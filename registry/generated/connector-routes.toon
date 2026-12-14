@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=CONNECTOR_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[3]{id,uri,source_kind,effects}:
+  router://host/mesh/query/targets,router://host/mesh/query/targets,connector,read
+  router://host/plan/query/diagnose,router://host/plan/query/diagnose,connector,read
+  router://host/route/query/resolve,router://host/route/query/resolve,connector,read
