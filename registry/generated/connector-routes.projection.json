@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:396b1de409441a4e2341f91a16d86b4b55ea36beea9824d2d941bdd37fafb1d2",
+      "effects": [
+        "read"
+      ],
+      "id": "router://host/mesh/query/targets",
+      "scheme": "router",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "router://host/mesh/query/targets"
+    },
+    {
+      "content_sha256": "sha256:396b1de409441a4e2341f91a16d86b4b55ea36beea9824d2d941bdd37fafb1d2",
+      "effects": [
+        "read"
+      ],
+      "id": "router://host/plan/query/diagnose",
+      "scheme": "router",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "router://host/plan/query/diagnose"
+    },
+    {
+      "content_sha256": "sha256:396b1de409441a4e2341f91a16d86b4b55ea36beea9824d2d941bdd37fafb1d2",
+      "effects": [
+        "read"
+      ],
+      "id": "router://host/route/query/resolve",
+      "scheme": "router",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "router://host/route/query/resolve"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/connector-routes.registry.policy",
+  "spec_sha256": "sha256:49e62a7e80ed548ca5a6c7d66490e2f212d241439f16f84c3ef16fa53f0529a3",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
